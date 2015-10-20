@@ -5,7 +5,6 @@ The UISearchController class defines an interface that manages the presentation 
 *  搜索结果控制器searchResultsController管理搜索的结果  父类是UIViewController
 
 #### Search Controller初始化
-**Code**
 `init(searchResultsController searchResultsController: UIViewController?)`
 
 **Parameters**
