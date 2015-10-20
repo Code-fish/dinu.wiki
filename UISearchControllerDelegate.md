@@ -20,6 +20,7 @@ This method is only called when the search controller is automatically presented
 Presents the designated search controller. 展示指定的搜索结果
 
 `optional func presentSearchController(_ searchController: UISearchController)`
+参数是UISearchController类型的
 
 This method is called when the user begins editing in the search controller or the active property is set to YES. A default presentation is performed if you do not implement this method or present the controller yourself.
 
